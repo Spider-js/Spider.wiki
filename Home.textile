@@ -1,0 +1,33 @@
+<html>
+  <head>
+    <style media="screen">
+      code {
+        background: rgba(0, 200, 200, 0.5);
+        border-radius; 3px;
+      }
+    </style>
+    <style media="screen">
+      pre {
+        background: rgba(0, 200, 200, 0.5);
+        border-radius; 3px;
+      }    
+    </style>
+
+
+  </head>
+  <body>
+    If variable <code>$a ==1</code>
+    If <code>$b == 2</code>
+    ...
+    ...
+    e.g.
+    <pre>
+      if($a ==1)
+      {
+        ...
+      }
+      ...
+      ...
+    </pre>
+  </body>
+</html>
